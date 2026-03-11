@@ -1,0 +1,7 @@
+[
+  {"title": "Python Crash Course", "author": "Eric Matthes", "publication_year": "2015"},
+  {"title": "Fluent Python", "author": "Luciano Ramalho", "publication_year": "2015"},
+  {"title": "Effective Python", "author": "Brett Slatkin", "publication_year": "2015"},
+  {"title": "Automate the Boring Stuff with Python", "author": "Al Sweigart", "publication_year": "2015"},
+  {"title": "Learning Python", "author": "Mark Lutz", "publication_year": "1999"}
+]
